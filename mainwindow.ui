@@ -1,0 +1,1349 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1631</width>
+        <height>910</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>MainWindow</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true" />
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="mainLayout" stretch="0,0,1">
+        <item>
+          <layout class="QHBoxLayout" name="hbox_21" stretch="0,2,1,1,4,1">
+            <item>
+              <widget class="QLabel" name="label">
+                <property name="font">
+                  <font>
+                    <bold>true</bold>
+                  </font>
+                </property>
+                <property name="text">
+                  <string>COM PORT:</string>
+                </property>
+                <property name="alignment">
+                  <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <widget class="QComboBox" name="cb_portslist" />
+            </item>
+            <item>
+              <widget class="QPushButton" name="pb_connect">
+                <property name="text">
+                  <string>Connect</string>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <widget class="QPushButton" name="pb_refresh">
+                <property name="text">
+                  <string>Refresh Ports List</string>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <spacer name="spacer_20">
+                <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                  <size>
+                    <width>40</width>
+                    <height>20</height>
+                  </size>
+                </property>
+              </spacer>
+            </item>
+            <item>
+              <widget class="QPushButton" name="pb_refresh_2">
+                <property name="text">
+                  <string>Clear Window</string>
+                </property>
+              </widget>
+            </item>
+          </layout>
+        </item>
+        <item>
+          <layout class="QHBoxLayout" name="columnsLayout" stretch="1,1,1,1">
+            <item>
+              <layout class="QVBoxLayout" name="vbox_7">
+                <item>
+                  <widget class="QGroupBox" name="gb_dc_motor">
+                    <property name="title">
+                      <string>DC Motor Control</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_dc_motor">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0" colspan="2">
+                        <layout class="QHBoxLayout" name="hbox_1">
+                          <item>
+                            <widget class="QPushButton" name="pb_rotate_ccw">
+                              <property name="text">
+                                <string>Rotate CCW</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_rotate_cw">
+                              <property name="text">
+                                <string>Rotate CW</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="lbl_speed">
+                          <property name="text">
+                            <string>Speed:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <layout class="QHBoxLayout" name="hbox_2" stretch="3,1">
+                          <item>
+                            <widget class="QSlider" name="hs_speed">
+                              <property name="sizePolicy">
+                                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                                  <horstretch>0</horstretch>
+                                  <verstretch>0</verstretch>
+                                </sizepolicy>
+                              </property>
+                              <property name="sizeIncrement">
+                                <size>
+                                  <width>0</width>
+                                  <height>0</height>
+                                </size>
+                              </property>
+                              <property name="pageStep">
+                                <number>10</number>
+                              </property>
+                              <property name="orientation">
+                                <enum>Qt::Horizontal</enum>
+                              </property>
+                              <property name="tickPosition">
+                                <enum>QSlider::NoTicks</enum>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QLineEdit" name="le_dc_motor_speed" />
+                          </item>
+                        </layout>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_servo">
+                    <property name="title">
+                      <string>Servo Motor Control</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_servo">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_5">
+                          <property name="text">
+                            <string>Max Angle:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QLineEdit" name="le_servo_maxAngle" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_17">
+                          <property name="text">
+                            <string>Min Ticks:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="le_servo_minTicks" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_18">
+                          <property name="text">
+                            <string>Max Ticks:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="le_servo_maxTicks" />
+                      </item>
+                      <item row="3" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_servoParam">
+                          <property name="text">
+                            <string>Set Servo Parameters</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="4" column="0">
+                        <widget class="QLabel" name="label_4">
+                          <property name="text">
+                            <string>Position[Deg]:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="4" column="1">
+                        <layout class="QHBoxLayout" name="hbox_3" stretch="2,2,1">
+                          <item>
+                            <widget class="QLineEdit" name="le_servo_pos" />
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_servoPos">
+                              <property name="text">
+                                <string>Go To Position</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QDial" name="dial_servo">
+                              <property name="layoutDirection">
+                                <enum>Qt::LeftToRight</enum>
+                              </property>
+                              <property name="minimum">
+                                <number>0</number>
+                              </property>
+                              <property name="maximum">
+                                <number>270</number>
+                              </property>
+                              <property name="singleStep">
+                                <number>1</number>
+                              </property>
+                              <property name="sliderPosition">
+                                <number>0</number>
+                              </property>
+                              <property name="tracking">
+                                <bool>true</bool>
+                              </property>
+                              <property name="orientation">
+                                <enum>Qt::Vertical</enum>
+                              </property>
+                              <property name="invertedAppearance">
+                                <bool>false</bool>
+                              </property>
+                              <property name="invertedControls">
+                                <bool>false</bool>
+                              </property>
+                              <property name="wrapping">
+                                <bool>true</bool>
+                              </property>
+                              <property name="maximumSize">
+                                <size>
+                                  <width>48</width>
+                                  <height>48</height>
+                                </size>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_solenoid">
+                    <property name="title">
+                      <string>Solenoid</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_solenoid">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0" colspan="2">
+                        <layout class="QHBoxLayout" name="hbox_4">
+                          <item>
+                            <widget class="QPushButton" name="pb_solenoid_on">
+                              <property name="text">
+                                <string>Solenoid ON</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_solenoid_off">
+                              <property name="text">
+                                <string>Solenoid OFF</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="1" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_solenoid_peakhold">
+                          <property name="text">
+                            <string>Solenoid ON - Peak and Hold</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_20">
+                          <property name="text">
+                            <string>Current Duty:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="le_peakHold_duty" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_21">
+                          <property name="text">
+                            <string>New Hold Duty:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <layout class="QHBoxLayout" name="hbox_5" stretch="2,1">
+                          <item>
+                            <widget class="QLineEdit" name="le_peakHold_newDuty" />
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_set_peakHold_duty">
+                              <property name="text">
+                                <string>Set</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="spacer_6">
+                    <property name="orientation">
+                      <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                      <size>
+                        <width>20</width>
+                        <height>40</height>
+                      </size>
+                    </property>
+                  </spacer>
+                </item>
+              </layout>
+            </item>
+            <item>
+              <layout class="QVBoxLayout" name="vbox_11">
+                <item>
+                  <widget class="QGroupBox" name="gb_leds">
+                    <property name="title">
+                      <string>Addressable LEDs</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_leds">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_14">
+                          <property name="text">
+                            <string>Number of LEDs:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <layout class="QHBoxLayout" name="hbox_8" stretch="1,1">
+                          <item>
+                            <widget class="QLineEdit" name="le_ledsNum" />
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_set_leds_num">
+                              <property name="text">
+                                <string>Set Number of LEDs</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_11">
+                          <property name="text">
+                            <string>RED:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="le_led_red_val" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_12">
+                          <property name="text">
+                            <string>GREEN:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="le_led_green_val" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_13">
+                          <property name="text">
+                            <string>BLUE:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <widget class="QLineEdit" name="le_led_blue_val" />
+                      </item>
+                      <item row="4" column="0">
+                        <widget class="QLabel" name="label_16">
+                          <property name="text">
+                            <string>LED Index:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="4" column="1">
+                        <layout class="QHBoxLayout" name="hbox_9" stretch="1,1">
+                          <item>
+                            <widget class="QLineEdit" name="le_led_index" />
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_set_single_led">
+                              <property name="text">
+                                <string>Set Color</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="5" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_set_all_leds">
+                          <property name="text">
+                            <string>Set All LEDs color</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_peripherals">
+                    <property name="title">
+                      <string>Peripherals</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_peripherals">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_6">
+                          <property name="text">
+                            <string>Encoder:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QLineEdit" name="le_encoder" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_9">
+                          <property name="text">
+                            <string>Analog [V]:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="le_analog" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_7">
+                          <property name="text">
+                            <string>DAC1:</string>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="le_dac1" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_8">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>DAC2:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <widget class="QLineEdit" name="le_dac2" />
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="spacer_10">
+                    <property name="orientation">
+                      <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                      <size>
+                        <width>20</width>
+                        <height>40</height>
+                      </size>
+                    </property>
+                  </spacer>
+                </item>
+              </layout>
+            </item>
+            <item>
+              <layout class="QVBoxLayout" name="vbox_13">
+                <item>
+                  <widget class="QGroupBox" name="gb_can">
+                    <property name="title">
+                      <string>CAN Bus</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_can">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_24">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>ID TYPE:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QComboBox" name="can_id_type_cb" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_23">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>CAN ID:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="can_id_le" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_25">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>FRAME TYPE:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QComboBox" name="can_frame_type_cb" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_26">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>DATA LENGTH CODE (DLC):</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <widget class="QComboBox" name="can_dlc_cb" />
+                      </item>
+                      <item row="4" column="0">
+                        <widget class="QLabel" name="label_27">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>DATA PAYLOAD:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="4" column="1">
+                        <widget class="QLineEdit" name="can_data_le" />
+                      </item>
+                      <item row="5" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_can_send_msg">
+                          <property name="text">
+                            <string>SEND CANBUS PACKET</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_rs485">
+                    <property name="title">
+                      <string>RS485</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_rs485">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_31">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Baudrate:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QComboBox" name="rs485_baudrate_cb" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_30">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Slave ID:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="rs485_slaveID_le" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_32">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Data Length:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QComboBox" name="rs485_data_length_cb" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_33">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Data:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <widget class="QLineEdit" name="rs485_data_le" />
+                      </item>
+                      <item row="4" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_rs485_send_msg">
+                          <property name="text">
+                            <string>SEND RS485 PACKET</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_rs232">
+                    <property name="title">
+                      <string>RS232</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_rs232">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_35">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Baudrate:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QComboBox" name="rs232_baudrate_cb" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_36">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Data Length:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QComboBox" name="rs232_data_length_cb" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_37">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Data:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="rs232_data_le" />
+                      </item>
+                      <item row="3" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_rs232_send_msg">
+                          <property name="text">
+                            <string>SEND RS232 PACKET</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="spacer_12">
+                    <property name="orientation">
+                      <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                      <size>
+                        <width>20</width>
+                        <height>40</height>
+                      </size>
+                    </property>
+                  </spacer>
+                </item>
+              </layout>
+            </item>
+            <item>
+              <layout class="QVBoxLayout" name="vbox_19">
+                <item>
+                  <widget class="QGroupBox" name="gb_i2c">
+                    <property name="title">
+                      <string>I2C</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_i2c">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_45">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Slave Address:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QLineEdit" name="i2c_addr_le" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_40">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Operation:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QComboBox" name="i2c_operation_cb" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_46">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Register Size:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QComboBox" name="i2c_reg_size_cb" />
+                      </item>
+                      <item row="3" column="0">
+                        <widget class="QLabel" name="label_47">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Register Address:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="3" column="1">
+                        <widget class="QLineEdit" name="i2c_reg_le" />
+                      </item>
+                      <item row="4" column="0">
+                        <widget class="QLabel" name="label_48">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Write Data:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="4" column="1">
+                        <widget class="QLineEdit" name="i2c_data_le" />
+                      </item>
+                      <item row="5" column="0">
+                        <widget class="QLabel" name="label_49">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Read Length:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="5" column="1">
+                        <widget class="QSpinBox" name="i2c_read_len_sb">
+                          <property name="value">
+                            <number>8</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="6" column="0">
+                        <widget class="QLabel" name="label_50">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Speed:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="6" column="1">
+                        <widget class="QComboBox" name="i2c_speed_cb" />
+                      </item>
+                      <item row="7" column="0">
+                        <widget class="QLabel" name="label_51">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Timeout [ms]:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="7" column="1">
+                        <widget class="QLineEdit" name="i2c_timeout_le" />
+                      </item>
+                      <item row="8" column="0" colspan="2">
+                        <layout class="QHBoxLayout" name="hbox_14">
+                          <item>
+                            <widget class="QPushButton" name="pb_i2c_send">
+                              <property name="text">
+                                <string>Send</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_i2c_scan">
+                              <property name="text">
+                                <string>Scan</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="9" column="0">
+                        <widget class="QLabel" name="label_i2c_bit">
+                          <property name="text">
+                            <string>Bit number:</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="9" column="1">
+                        <layout class="QHBoxLayout" name="hbox_i2c_bit" stretch="1,1,1">
+                          <item>
+                            <widget class="QSpinBox" name="i2c_bit_sb">
+                              <property name="minimum">
+                                <number>0</number>
+                              </property>
+                              <property name="maximum">
+                                <number>7</number>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_i2c_bit_set">
+                              <property name="text">
+                                <string>Set bit</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_i2c_bit_clear">
+                              <property name="text">
+                                <string>Clear bit</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="10" column="0">
+                        <widget class="QLabel" name="label_53">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Continuous Interval [ms]:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="10" column="1">
+                        <widget class="QLineEdit" name="i2c_continuous_le_2" />
+                      </item>
+                      <item row="11" column="0" colspan="2">
+                        <widget class="QPushButton" name="i2c_continuous_on">
+                          <property name="text">
+                            <string>Continuous ON</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_io1">
+                    <property name="title">
+                      <string>I/O 1: PWM (NON PROTECTED!)</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_io1">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_39">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>IO1:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <layout class="QHBoxLayout" name="hbox_15">
+                          <item>
+                            <widget class="QPushButton" name="pb_io1_pwm_on">
+                              <property name="text">
+                                <string>PWM ON</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_io1_out_pwm">
+                              <property name="text">
+                                <string>PWM OFF</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_29">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>PWM Frequency: [Hz]:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="io1_le_pwm_hz" />
+                      </item>
+                      <item row="2" column="0">
+                        <widget class="QLabel" name="label_41">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Duty Cycle [%]:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="2" column="1">
+                        <widget class="QLineEdit" name="io1_le_pwm_dc" />
+                      </item>
+                      <item row="3" column="0" colspan="2">
+                        <widget class="QPushButton" name="pb_io1_pwm_set">
+                          <property name="text">
+                            <string>SET PWM Parameters</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QGroupBox" name="gb_io2">
+                    <property name="title">
+                      <string>I/O 2: (NON PROTECTED GPIO)</string>
+                    </property>
+                    <layout class="QFormLayout" name="form_gb_io2">
+                      <property name="labelAlignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                      <property name="fieldGrowthPolicy">
+                        <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+                      </property>
+                      <property name="rowWrapPolicy">
+                        <enum>QFormLayout::DontWrapRows</enum>
+                      </property>
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="label_43">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>IO2:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <layout class="QHBoxLayout" name="hbox_16">
+                          <item>
+                            <widget class="QPushButton" name="pb_io2_input">
+                              <property name="text">
+                                <string>INPUT</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_io2_out_high">
+                              <property name="text">
+                                <string>Output HIGH</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_io2_out_low">
+                              <property name="text">
+                                <string>Output LOW</string>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_io2_out_pwm">
+                              <property name="text">
+                                <string>Output PWM</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="label_44">
+                          <property name="lineWidth">
+                            <number>1</number>
+                          </property>
+                          <property name="text">
+                            <string>Pulse[ms]:</string>
+                          </property>
+                          <property name="margin">
+                            <number>0</number>
+                          </property>
+                          <property name="indent">
+                            <number>-1</number>
+                          </property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <layout class="QHBoxLayout" name="hbox_17" stretch="2,1">
+                          <item>
+                            <widget class="QLineEdit" name="io2_le_pulse_ms" />
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="pb_io2_pulse">
+                              <property name="text">
+                                <string>Pulse</string>
+                              </property>
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="spacer_18">
+                    <property name="orientation">
+                      <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                      <size>
+                        <width>20</width>
+                        <height>40</height>
+                      </size>
+                    </property>
+                  </spacer>
+                </item>
+              </layout>
+            </item>
+          </layout>
+        </item>
+        <item>
+          <widget class="QTextEdit" name="te_commsWindow" />
+        </item>
+      </layout>
+    </widget>
+    <widget class="QMenuBar" name="menubar">
+      <property name="geometry">
+        <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>1631</width>
+          <height>21</height>
+        </rect>
+      </property>
+    </widget>
+    <widget class="QStatusBar" name="statusbar" />
+  </widget>
+  <resources />
+  <connections />
+</ui>

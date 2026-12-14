@@ -1,0 +1,5 @@
+build/
+EXE/
+*.user
+*.bak
+mainwindow - Copy.ui
